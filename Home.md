@@ -1,6 +1,6 @@
 # Welcome to the deephaven-core wiki.
 
-This page intends to provide some navigation guidance related to Deephaven's source-available project. The sidebar has links that provide to help answer questions related to project management, support communications, contributing to the project, and other content.
+This page intends to provide navigation guidance related to Deephaven's source-available project. The sidebar has links that provide to help answer questions related to project management, support communications, contributing to the project, and other content.
 
 If you would like to learn about Deephaven's value proposition, these media are intended to be efficient introductions:
 * [the deephaven.io website](https://deephaven.io/),
