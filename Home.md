@@ -5,7 +5,7 @@ This page intends to provide some navigation guidance related to Deephaven's sou
 If you would like to learn about Deephaven's value proposition, these media are intended to be efficient introductions:
 * [the deephaven.io website](https://deephaven.io/),
 * [the community documentation site](https://deephaven.io/core/docs/),
-* [a quick overview of what's, why's, how's of Deephaven](https://deephaven.io/core/docs/conceptual/deephaven-overview/),
+* [a quick overview of the what's, why's, how's of Deephaven](https://deephaven.io/core/docs/conceptual/deephaven-overview/),
 * an overview of the architecture inside Deephaven.
 
 To receive updates and content, please [follow us on Twitter](https://twitter.com/deephaven) or subscribe to our monthly newsletter.
