@@ -17,15 +17,15 @@ We will follow VS Code's choices for annotations:
 # Project organization
 We intend to release new versions of the project at the end of each month. At any time, deliveries intended for the then-subsequent two months should be found in the appropriate GitHub Milestone, respectively.  
 
-The itemization below is by category. Within a particular generation of a theme, the ordering represents (some effort to present) relative priority and possible chronology. 
+The itemization below is by category. Within a particular generation of a theme, the ordering represents relative priority and possible chronology. 
 
 
 # Themes
-Work will fall into the following categories. 
+Work will fall into the following categories: 
 
 * General ease of use.
 * Query engine capabilities.
-* Python, AI, ML, and Data science integrations and tooling.
+* Python, AI, ML, and Data Science integrations and tooling.
 * UI/UX features. (To be released in this project or web-client-ui.)
 * Data sources and sinks.
 * Client APIs.
