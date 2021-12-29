@@ -55,6 +55,14 @@ Work will fall into the following categories:
    - [ ] Provide a framework for unit testing DH scripts and code.
 <br/><br/>
 
+- [ ] :yellow_circle: Make Jupyter work with Deephaven. 
+   - [ ] :bulb: Research usage patterns related to client and server modes for Deephaven with Jupyter.
+   - [ ] Provide connection between Deephaven server and a remote Jupyter-Hub service.
+   - [ ] Support launch of Deephaven kernel within an iPython client.
+   - [ ] :bulb: Research using Deephaven as a library within local Jupyter; install DH-Python client speaking remotely to DH worker.
+   - [ ] Deliver Deephaven table and plotting widgets to Jupyter experience.
+<br/><br/>
+
 - [ ] Ensure UI experiences are slick:
    - [ ] Visit the design of notebook saving and sharing.
    - [ ] Allow notebooks to be referenced in function calls.
@@ -62,16 +70,7 @@ Work will fall into the following categories:
    - [ ] Git integration
 <br/><br/>
 
-- [ ] :yellow_circle: Make Jupyter work with Deephaven. 
-   - [ ] :bulb:Research usage patterns related to client and server modes for Deephaven with Jupyter.
-   - [ ] Provide connection between Deephaven server and a remote Jupyter-Hub service.
-   - [ ] Support launch of Deephaven kernel within an iPython client.
-   - [ ] :bulb:Research using Deephaven as a library within local Jupyter; install DH-Python client speaking remotely to DH worker.
-   - [ ] Deliver Deephaven table and plotting widgets to Jupyter experience.
-<br/><br/>
-
 - [ ] Improve developers ability to deliver updating data to the server:
-   - [ ] :runner: Improve input-table API.
    - [ ] Write a QST-wrapper that provides single-row-oriented publishing using the input-table API.
    - [ ] Improve StreamPublisher chunk-oriented interface.
    - [ ] Dev-rel: Provide examples and implementation-guidance related to the stream-utility that consumes chunks and employs the stream-to-table adapter (using Kafka-ingestion-styled code).
@@ -89,7 +88,7 @@ Work will fall into the following categories:
 - [ ] :runner: Dev-rel:  Support instances of Deephaven-as-a-public-publisher of table data to (i) serve as an example, and (ii) provide value to chosen vertical(s).
 
 - [ ] Make DH-tables-via-Barrage consumers very simple to create:
-   - [ ] Provide a web i-frame with a DH table that can be simply configured to provide viewports of a configured, accessible table.
+   - [ ] Provide a web-frame with a DH table that can be simply configured to provide viewports of a configured, accessible table.
    - [ ] Provide a web-frame with an interactive DH-plot that can be simply configured to connect to a server.
    - [ ] Provide simple QST table as (i) remote, and/or (ii) stream consumer.
    - [ ] Support authentication in simple clients.
@@ -131,6 +130,9 @@ Work will fall into the following categories:
    - [ ] Plumb through pivot tables. 
 <br/><br/>
 
+- [ ] :bulb:Research replacing the Java array implementation of chunks with Apache Arrow ValueVectors instead as a POC.
+<br/>
+
 - [ ] :runner: Complete support for recent Java versions.
 
 - [ ] Improve support for data types as it relates to popular open formats.
@@ -154,9 +156,6 @@ Work will fall into the following categories:
 - [ ] Support access controls in the engine once Barrage supports it in the API.
 
 - [ ] Improve functions for easily analyzing query performance; i.e. performanceOverview(). 
-
-- [ ] :bulb:Research replacing the Java array implementation of chunks with Apache Arrow ValueVectors instead as a POC.
-<br/>
 
 - [ ] Contemplate efforts to align Deephaven software with core technology innovations:
    - [ ] Explore alternative bytecode-generation strategies.
