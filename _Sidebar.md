@@ -7,7 +7,7 @@
 * [Related projects](https://github.com/deephaven)
   * [Barrage, wire protocol](https://github.com/deephaven/barrage)
   * [Web-Client-UI](https://github.com/deephaven/barrage)
-  * [Bencher, perf](https://github.com/deephaven/bencher)
+  * [Bencher, performance measurement](https://github.com/deephaven/bencher)
   * [JPy, Py-Java bridge](https://github.com/deephaven/jpy)
 
 ### Help, Issues, Communication
