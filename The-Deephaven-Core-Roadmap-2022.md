@@ -33,20 +33,6 @@ Work will fall into the following categories:
 
 
 # General ease of use
-- [ ] :runner: Deployment and distribution.
-   
-   - [ ] :runner: Support straight-forward non-Dockerized, Envoy-independent builds.
-      - [ ] :runner: Support “secure sockets” over Jetty.
-      - [ ] :runner: Provide wheel-building for various platforms, and Python versions.
-   - [ ] Other deployment-related items.
-      - [ ] Expand jar distribution.
-      - [ ] Provide a thin-jar for communicating with dynamic tables off the wire.
-<br/><br/>
-
-- [ ] Streamline the production of a custom Java server application (by a user).
-   - [ ] Make dagger modules more reusable so Java apps can start things their own way.
-   - [ ] Support run-and-done use cases that dump derived output to a sink.
-<br/><br/>
 
 - [ ] :yellow_circle: Extend the embrace of popular developer tools and developer best practices.
    - [ ] Improve development using IntelliJ, VS Code w/ the DH library.
@@ -93,6 +79,21 @@ Work will fall into the following categories:
    - [ ] Provide simple QST table as (i) remote, and/or (ii) stream consumer.
    - [ ] Support authentication in simple clients.
    - [ ] Support access controls from simple clients.
+
+- [ ] :runner: Deployment and distribution.
+   
+   - [ ] :runner: Support straight-forward non-Dockerized, Envoy-independent builds.
+      - [ ] Support “secure sockets” over Jetty.
+      - [ ] Provide wheel-building for various platforms, and Python versions.
+   - [ ] Other deployment-related items.
+      - [ ] Expand jar distribution.
+      - [ ] Provide a thin-jar for communicating with dynamic tables off the wire.
+<br/><br/>
+
+- [ ] Streamline the production of a custom Java server application (by a user).
+   - [ ] Make dagger modules more reusable so Java apps can start things their own way.
+   - [ ] Support run-and-done use cases that dump derived output to a sink.
+<br/><br/>
 
 - [ ] :bulb:Research, design, implement multi-node concurrency and map-reduce workflows.
 
@@ -204,16 +205,15 @@ Work will fall into the following categories:
 
 - [ ] Enhance IDE Notebooks to support (i) “cell design”, (ii) markdown, and (iii) improved UX.
 
-- [ ] :runner: Support and evolve an Extensions framework that enables users to deliver enhanced functionality server-side.
-   - [ ] Rendering matplotlib as a first example.
-   - [ ] Render seaborn.
-   - [ ] Contemplate extensions for ggplot, etc.; potentially via new contributors.
-<br/><br/>
-
-- [ ] :runner: Support and evolve a Plug-Ins framework that enables users to extend UI capabilities, outright or as coupled with Extensions.
-   - [ ] Support App-level Plug-Ins.
-   - [ ] Support Dashboard-level Plug-Ins.
-   - [ ] Support Table-level Plug-Ins.
+- [ ] :runner: Support and evolve a Plug-In framework.
+   - Enable users to deliver enhanced functionality server-side.
+     - [ ] Rendering matplotlib as a first example.
+     - [ ] Render seaborn.
+     - [ ] Contemplate extensions for ggplot, etc.; potentially via new contributors.
+   - Enables users to extend UI capabilities, outright or as coupled with server-side Plug-Ins.
+     - [ ] Support App-level Plug-Ins.
+     - [ ] Support Dashboard-level Plug-Ins.
+     - [ ] Support Table-level Plug-Ins.
 <br/><br/>
 
 - [ ] :yellow_circle: :runner: Implement and extend Playwright testing suite.
@@ -225,9 +225,9 @@ Work will fall into the following categories:
    - [ ] D3
 <br/><br/>
 
-- [ ] :yellow_circle: Support plotBy() (-- i.e. UI-driven keyed filtering for plots).
+- [ ] :yellow_circle: :runner: Support plotBy() (-- i.e. UI-driven keyed filtering for plots).
 
-- [ ] Provide UI integration for authentication.
+- [ ] Provide API support and UI integration for authentication.
 
 - [ ] Support rendering of scripted aggregation views:
    - [ ] Deliver tree tables.
@@ -235,7 +235,7 @@ Work will fall into the following categories:
    - [ ] Design and implement rendering programmatically-created pivot tables.
    - [ ] Support creation of pivot tables from the web UI. 
 
-- [ ] :bulb:Research dashboard and website builder workflows (a la R-Shiny).
+- [ ] :bulb: Research dashboard and website builder workflows (a la R-Shiny).
 <br/><br/><br/>
 
 # Client APIs and the DH-gRPC-API
