@@ -248,7 +248,7 @@ Work will fall into the following categories:
 
 - [ ] Java
    - [ ] Improve packaging and deployment.
-   - [ ] Improve experience of delivering the LiveTableMonitor (-- the updating, Barrage client) model into Java clients.
+   - [ ] Improve experience of delivering the UpdateGraphProcessor (-- the updating, Barrage client) model into Java clients.
 <br/><br/>
 
 - [ ] C++
