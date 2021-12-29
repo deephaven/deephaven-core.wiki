@@ -15,6 +15,8 @@
 * [GitHub Discussions](https://github.com/deephaven/deephaven-core/discussions)
 * [Deephaven's Gitter chat room](https://gitter.im/deephaven/deephaven)
 * [deephaven.io/core/docs](https://deephaven.io/core/docs/)
+  * [Quick start](https://deephaven.io/core/docs/tutorials/quickstart/)
+  * [First tutorial](https://deephaven.io/core/docs/tutorials/quickstart/) 
   * [API Javadocs](https://deephaven.io/core/javadoc/)
   * [API PyDocs](https://deephaven.io/core/pydoc/)
   * [Python client docs](https://deephaven.io/core/client-api/python/index.html)
