@@ -77,12 +77,12 @@ Work will fall into the following categories:
    - [ ] Dev-rel: Provide examples and implementation-guidance related to the stream-utility that consumes chunks and employs the stream-to-table adapter (using Kafka-ingestion-styled code).
 <br/><br/>
 
-- [ ] Make DH-tables-via-Barrage publishers very simple to create:
-   - [ ] Provide a simple script that accesses a data source and publishes it for remote consumers:
+- [ ] :runner: Make DH-tables-via-Barrage publishers very simple to create:
+   - [ ] :runner: Provide a simple script that accesses a data source and publishes it for remote consumers:
       - [ ] For static sources, from Parquet, CSV, Orc, etc.
       - [ ] Dev-rel: Create a plug-in for publishing a CSV or Parquet file from S3 or Google Cloud.
       - [ ] For dynamic sources, from DH applications, Kafka, RedPanda, CDC.
-   - [ ] Enhance the implementation to designate the API calls that are permitted via clients (filter, sort, custom columns, etc.)
+   - [ ] :runner: Enhance the implementation to designate the API calls that are permitted via clients (filter, sort, custom columns, etc.)
    - [ ] Provide analytics interface for resource consumption of simple data-publishing servers.
 <br/><br/>
 
