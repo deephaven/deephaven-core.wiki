@@ -34,11 +34,13 @@ Work will fall into the following categories:
 
 # General ease of use
 - [ ] :runner: Deployment and distribution.
-   - [ ] Expand jar distribution.
+   
    - [ ] :runner: Support straight-forward non-Dockerized, Envoy-independent builds.
       - [ ] :runner: Support “secure sockets” over Jetty.
       - [ ] :runner: Provide wheel-building for various platforms, and Python versions.
-   - [ ] Provide a thin-jar for communicating with dynamic tables off the wire.
+   - [ ] Other deployment-related items.
+      - [ ] Expand jar distribution.
+      - [ ] Provide a thin-jar for communicating with dynamic tables off the wire.
 <br/><br/>
 
 - [ ] Streamline the production of a custom Java server application (by a user).
