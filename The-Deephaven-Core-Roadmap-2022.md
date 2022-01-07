@@ -123,7 +123,7 @@ Work will fall into the following categories:
    - [ ] Support outerJoin() – static and incremental.
    - [ ] Multi-threading:
       - [ ] Provide multi-threaded where().
-      - [ ] Provide multi-threaded update().
+      - [ ] :runner: Provide multi-threaded update().
       - [ ] :bulb:Research using fetching and initializing the Python globals in a GIL-safe way to avail Python users of concurrent operations.
 <br/><br/>
 
