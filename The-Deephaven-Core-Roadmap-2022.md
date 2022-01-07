@@ -34,29 +34,32 @@ Work will fall into the following categories:
 
 # General ease of use
 
-- [ ] :yellow_circle: Extend the embrace of popular developer tools and developer best practices.
-   - [ ] Improve development using IntelliJ, VS Code w/ the DH library.
-   - [ ] Improve the joy of use at the intersection of PyCharm, Deephaven, its PyDocs, and auto-complete.
+- [ ] :yellow_circle: Provide Deephaven as a library to be integrated naturally into Python clients.  
+
+- [ ] :yellow_circle: Support Jupyter-Deephaven interoperability. 
+   - [ ] :yellow_circle: Make using Jupyter as a Deephaven Python-client easy.
+   - [ ] :yellow_circle: Support use of Deephaven library for server experience in Jupyter.
+   - [ ] Integrate Deephaven (Barrage) widgets in Jupyter client- and as-a-library experiences.
+   - [ ] Ensure users can use the Jupyter Console experience productively with Deephaven (including widget use).  
+<br/><br/>
+
+- [ ] :yellow_circle: Improve the development experience.
+   - [ ] Improve the language server for embedding query strings -- in support of improved auto-complete.
    - [ ] Provide easy ability to publish jars.
+   - [ ] :bulb: :yellow_circle: Research and deliver a first-class integration with VS Code.
+   - [ ] :bulb: Research and deliver a first-class integration with PyCharm.
+   - [ ] :bulb: Research and deliver a first-class integration with IntelliJ.
+      - [ ] Understand relevance for IntelliJ IDEA database integration for Deephaven users.   
    - [ ] Provide a framework for unit testing DH scripts and code.
 <br/><br/>
 
-- [ ] :yellow_circle: Make Jupyter work with Deephaven. 
-   - [ ] :bulb: Research usage patterns related to client and server modes for Deephaven with Jupyter.
-   - [ ] Provide connection between Deephaven server and a remote Jupyter-Hub service.
-   - [ ] Support launch of Deephaven kernel within an iPython client.
-   - [ ] :bulb: Research using Deephaven as a library within local Jupyter; install DH-Python client speaking remotely to DH worker.
-   - [ ] Deliver Deephaven table and plotting widgets to Jupyter experience.
+- [ ] Dev-rel: Host training notebooks on Colab.
 <br/><br/>
 
-- [ ] Ensure UI experiences are slick:
-   - [ ] Visit the design of notebook saving and sharing.
-   - [ ] Allow notebooks to be referenced in function calls.
-   - [ ] Enhance “app-mode” capabilities.
-   - [ ] Git integration
+- [ ] Enhance “app-mode” capabilities.
 <br/><br/>
 
-- [ ] Improve developers ability to deliver updating data to the server:
+- [ ] Improve developers' ability to deliver updating data to the server:
    - [ ] Write a QST-wrapper that provides single-row-oriented publishing using the input-table API.
    - [ ] Improve StreamPublisher chunk-oriented interface.
    - [ ] Dev-rel: Provide examples and implementation-guidance related to the stream-utility that consumes chunks and employs the stream-to-table adapter (using Kafka-ingestion-styled code).
@@ -203,8 +206,6 @@ Work will fall into the following categories:
 
 - [ ] :runner: Deliver UI-driven table conditional formatting.
 
-- [ ] Enhance IDE Notebooks to support (i) “cell design”, (ii) markdown, and (iii) improved UX.
-
 - [ ] :runner: Support and evolve a Plug-In framework.
    - Enable users to deliver enhanced functionality server-side.
      - [ ] Rendering matplotlib as a first example.
@@ -214,6 +215,12 @@ Work will fall into the following categories:
      - [ ] Support App-level Plug-Ins.
      - [ ] Support Dashboard-level Plug-Ins.
      - [ ] Support Table-level Plug-Ins.
+<br/><br/>
+
+- [ ] :yellow_circle: Deliver widgets
+   - [ ] Write software to support widgets that are (i) natively Barrage tables, (ii) deployable independent of server-side code, (iii) plumbed for easy development by the community, and (iv) able to be nicely embedded in third party applications.
+   - [ ] Release the Deephaven table and plot widgets as first examples.
+   - [ ] Add to the suite of available widgets.  
 <br/><br/>
 
 - [ ] :yellow_circle: :runner: Implement and extend Playwright testing suite.
@@ -226,6 +233,11 @@ Work will fall into the following categories:
 <br/><br/>
 
 - [ ] :yellow_circle: :runner: Support plotBy() (-- i.e. UI-driven keyed filtering for plots).
+
+- [ ] :yellow_circle: Research improved dashboarding experiences:
+   - [ ] Consider a Deephaven builder API to provide declarative development of widgets, layouts, input and parameterized-query experiences. 
+   - [ ] :bulb: Potentially integrate with Dash or Streamlit.
+<br/><br/>
 
 - [ ] Provide API support and UI integration for authentication.
 
@@ -259,6 +271,7 @@ Work will fall into the following categories:
 
 - [ ] Python
    - [ ] Wrap C++-client for doPush() and doExchange().
+   - [ ] Continue to evolve the client experience to emulate the Python server experience.
 <br/>
 
 - [ ] :muscle: Consider other language APIs.
