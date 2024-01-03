@@ -6,7 +6,7 @@
 * [The Deephaven Examples repo](https://github.com/deephaven-examples)
 * [Related projects](https://github.com/deephaven)
   * [Barrage, wire protocol](https://github.com/deephaven/barrage)
-  * [Web-Client-UI](https://github.com/deephaven/barrage)
+  * [Web-Client-UI](https://github.com/deephaven/web-client-ui)
   * [Bencher, measure perf](https://github.com/deephaven/bencher)
   * [JPy, Py-Java bridge](https://github.com/deephaven/jpy)
 
