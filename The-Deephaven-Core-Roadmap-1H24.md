@@ -1,8 +1,7 @@
-Our 2022 roadmap is centered around Deephaven’s core usage patterns as (1) a leading solution for working with real-time data (alone and with periodically-updating or static loads), (2) ELT (or as a link in ETL) of streams and batches at scale, and (3) an evolving peer-to-peer network of “streaming-table” publishers and consumers.
+Our roadmap for the first half of 2024 is centered around Deephaven’s core usage patterns as (1) a UI framework for live data (and batch data, too), (2) a versatile query engine for live workloads in Python and Java, and (3) a live data pipeline utility.
 
-It contemplates development over the next 12-24 months.  As the community engages (on [GitHub](https://github.com/deephaven/deephaven-core/discussions), [Gitter](https://gitter.im/deephaven/deephaven), [Twitter](https://twitter.com/deephaven), [Reddit](https://www.reddit.com/user/DeephavenDataLabs/)), evolving its interests and priorities, we will update the roadmap accordingly.  Further, some themes or intentions relate to research.  The result of those efforts may add or remove topics from the roadmap.
+Annotations:
 
-We will follow VS Code's choices for annotations:
 
 | Mark  | Status |
 | ------------- | ------------- |
@@ -15,99 +14,50 @@ We will follow VS Code's choices for annotations:
 
 
 # Project organization
-We intend to release new versions of the project at the end of each month. At any time, deliveries intended for the then-subsequent two months should be found in the appropriate GitHub Milestone, respectively.  
-
-The itemization below is by category. Within a particular generation of a theme, the ordering represents relative priority and possible chronology. 
+We intend to release new versions of the project at the end of each month. At any time, deliveries intended for the subsequent two months should be found in the appropriate GitHub Milestone, respectively.
 
 
 # Themes
-Work will fall into the following categories: 
-
-* General ease of use.
-* Query engine capabilities.
-* Python, AI, ML, and Data Science integrations and tooling.
-* UI/UX features. (To be released in this project or web-client-ui.)
-* Data sources and sinks.
-* Client APIs.
-* “Barrage” wire protocol.
+Work will fall into the following categories:
+*UI/UX framework capabilities. (To be delivered in this deephaven-core project, as well as [web-client-ui](https://github.com/deephaven/web-client-ui), [plugins](https://github.com/deephaven/deephaven-plugins), [ipywidgets](https://github.com/deephaven/deephaven-ipywidgets) and other complementary projects.)
+*Live ingestion.
+*Data lake interoperability.
+*Engine capabilities, Python interoperability.
+*Client APIs and the “Barrage” wire protocol (as found in this repo and [github/barrage](https://github.com/deephaven/barrage).
+*Gen-AI integrations
 
 
-# General ease of use
+
+# UI?UX framework
 
 - [ ] :yellow_circle: Provide Deephaven as a library to be integrated naturally into Python clients.  
 
-- [ ] :yellow_circle: Support Jupyter-Deephaven interoperability. 
-   - [ ] :yellow_circle: Make using Jupyter as a Deephaven Python-client easy.
-   - [ ] :yellow_circle: Support use of Deephaven library for server experience in Jupyter.
-   - [ ] Integrate Deephaven (Barrage) widgets in Jupyter client- and as-a-library experiences.
-   - [ ] Ensure users can use the Jupyter Console experience productively with Deephaven (including widget use).  
+- [ ] :yellow_circle: :runner: MVP version of deephaven.ui, a complete framework for live dashboards and widgets.
+   - [ ] :runner:  Integration of [React Spectrum](https://react-spectrum.adobe.com/) library of UI interactive and adaptive experiences.
+   - [ ] :runner: A rich interface for client-side callbacks and interactivity.
+   - [ ] :runner: Programmatic layouts via Python scripts.
 <br/><br/>
 
-- [ ] :yellow_circle: Improve the development experience.
-   - [ ] Improve the language server for embedding query strings -- in support of improved auto-complete.
-   - [ ] Provide easy ability to publish jars.
-   - [ ] :bulb: :yellow_circle: Research and deliver a first-class integration with VS Code.
-   - [ ] :bulb: Research and deliver a first-class integration with PyCharm.
-   - [ ] :bulb: Research and deliver a first-class integration with IntelliJ.
-      - [ ] Understand relevance for IntelliJ IDEA database integration for Deephaven users.   
-   - [ ] Provide a framework for unit testing DH scripts and code.
+- [ ] :yellow_circle: :runner: Ease-of-deployment related to Deephaven’s [plug-in infrastructure](https://github.com/deephaven/deephaven-plugins).
+   - [ ] :runner: Deephaven’s integration with PlotlyExpress (“Deephaven Express”)
+      - Integrate Deephaven’s smart-downsampler to line plots (- including real-time, ticking ones)
+      - Comprehensive documentation of Deephaven Express, plotly. Matplotlib, seaborn, and Java plotting.
+
+- [ ] :muscle: An interactive SQL UX (similar to the Python and Java Groovy exploratory and development IDEs provided today).
+
+- [ ] :bulb: :yellow_circle: UI/UX for writing queries using natural language.
+   - [ ] Slick integration of LLM-to-SQL utilities, leveraging Deephaven’s declarative Query Syntax Tree (QST) API and Apache Calcite.
+   - [ ] GUI experiences for typing English and inheriting tables, plots, widgets, and visualizations that update in real time.
 <br/><br/>
 
-- [ ] Dev-rel: Host training notebooks on Colab.
-<br/><br/>
+# Live ingestion
 
-- [ ] Enhance “app-mode” capabilities.
-<br/><br/>
-
-- [ ] Improve developers' ability to deliver updating data to the server:
-   - [ ] Write a QST-wrapper that provides single-row-oriented publishing using the input-table API.
-   - [ ] Improve StreamPublisher chunk-oriented interface.
-   - [ ] Dev-rel: Provide examples and implementation-guidance related to the stream-utility that consumes chunks and employs the stream-to-table adapter (using Kafka-ingestion-styled code).
-<br/><br/>
-
-- [ ] :runner: Make DH-tables-via-Barrage publishers very simple to create:
-   - [ ] :runner: Provide a simple script that accesses a data source and publishes it for remote consumers:
-      - [ ] For static sources, from Parquet, CSV, Orc, etc.
-      - [ ] Dev-rel: Create a plug-in for publishing a CSV or Parquet file from S3 or Google Cloud.
-      - [ ] For dynamic sources, from DH applications, Kafka, RedPanda, CDC.
-   - [ ] :runner: Enhance the implementation to designate the API calls that are permitted via clients (filter, sort, custom columns, etc.)
-   - [ ] Provide analytics interface for resource consumption of simple data-publishing servers.
-<br/><br/>
-
-- [ ] :runner: Dev-rel:  Support instances of Deephaven-as-a-public-publisher of table data to (i) serve as an example, and (ii) provide value to chosen vertical(s).
-
-- [ ] Make DH-tables-via-Barrage consumers very simple to create:
-   - [ ] Provide a web-frame with a DH table that can be simply configured to provide viewports of a configured, accessible table.
-   - [ ] Provide a web-frame with an interactive DH-plot that can be simply configured to connect to a server.
-   - [ ] Provide simple QST table as (i) remote, and/or (ii) stream consumer.
-   - [ ] Support authentication in simple clients.
-   - [ ] Support access controls from simple clients.
-
-- [ ] :runner: Deployment and distribution.
-   
-   - [ ] :runner: Support straight-forward non-Dockerized, Envoy-independent builds.
-      - [ ] Support “secure sockets” over Jetty.
-      - [ ] Provide wheel-building for various platforms, and Python versions.
-   - [ ] Other deployment-related items.
-      - [ ] Expand jar distribution.
-      - [ ] Provide a thin-jar for communicating with dynamic tables off the wire.
-<br/><br/>
-
-- [ ] Streamline the production of a custom Java server application (by a user).
-   - [ ] Make dagger modules more reusable so Java apps can start things their own way.
-   - [ ] Support run-and-done use cases that dump derived output to a sink.
-<br/><br/>
-
-- [ ] :bulb:Research, design, implement multi-node concurrency and map-reduce workflows.
-
-- [ ] :bulb:Research, design, implement Deephaven-as-a-cloud-service.
-
-- [ ] Improve errors, generally, and their translation in Python, specifically.
-<br/><br/><br/>
-
-# Query Engine Capabilities
-
-- [ ] :runner: Rewrite the primitives library. 
+- [ ] :yellow_circle: Packaging of powerful, general-purpose abstractions for ingesting live data from a variety of sources.
+- [ ] :runner: Live mapping of 1-to-N and streaming data with nested formats into live Deephaven tables. 
+- [ ] :runner: Improved Kafka support: Payload coverage and performance.
+- [ ] :runner: Improved JSON capabilities:
+   - [ ] Support metadata and common _metadata files in Parquet (-- this supports adding partitions to Parquet).
+   - [ ] :strong: :bulb: Integrate with Iceberg’s dynamic capabilities.
 
 - [ ] Continue investing in table operations’ engineering:
    - [ ] :runner: Improve performance of static operations:
