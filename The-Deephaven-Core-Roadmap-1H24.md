@@ -23,8 +23,8 @@ Work will fall into the following categories:
 * Live ingestion.
 * Data lake interoperability.
 * Engine capabilities, Python interoperability.
-* Client APIs and the “Barrage” wire protocol (as found in this repo and [github/barrage](https://github.com/deephaven/barrage).
-* Gen-AI integrations
+* Client APIs and the “Barrage” wire protocol (as found in this repo and [github/barrage](https://github.com/deephaven/barrage)).
+
 
 
 
