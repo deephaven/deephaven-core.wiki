@@ -55,7 +55,7 @@ Work will fall into the following categories:
 - [ ] :runner: Improved Kafka support: Payload coverage and performance.
 - [ ] :runner: Improved JSON capabilities:
    - [ ] Support metadata and common _metadata files in Parquet (-- this supports adding partitions to Parquet).
-   - [ ] :strong: :bulb: Integrate with Iceberg’s dynamic capabilities.
+   - [ ] :muscle: :bulb: Integrate with Iceberg’s dynamic capabilities.
 <br/><br/>
 
 # Data lake interoperability
