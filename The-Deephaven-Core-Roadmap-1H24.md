@@ -19,12 +19,12 @@ We intend to release new versions of the project at the end of each month. At an
 
 # Themes
 Work will fall into the following categories:
-*UI UX framework capabilities. (To be delivered in this deephaven-core project, as well as [web-client-ui](https://github.com/deephaven/web-client-ui), [plugins](https://github.com/deephaven/deephaven-plugins), [ipywidgets](https://github.com/deephaven/deephaven-ipywidgets) and other complementary projects.)
-*Live ingestion.
-*Data lake interoperability.
-*Engine capabilities, Python interoperability.
-*Client APIs and the “Barrage” wire protocol (as found in this repo and [github/barrage](https://github.com/deephaven/barrage).
-*Gen-AI integrations
+* UI UX framework capabilities. (To be delivered in this deephaven-core project, as well as [web-client-ui](https://github.com/deephaven/web-client-ui), [plugins](https://github.com/deephaven/deephaven-plugins), [ipywidgets](https://github.com/deephaven/deephaven-ipywidgets) and other complementary projects.)
+* Live ingestion.
+* Data lake interoperability.
+* Engine capabilities, Python interoperability.
+* Client APIs and the “Barrage” wire protocol (as found in this repo and [github/barrage](https://github.com/deephaven/barrage).
+* Gen-AI integrations
 
 
 
