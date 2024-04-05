@@ -1,6 +1,6 @@
 ### Project Management
 
-* [Roadmap](https://github.com/deephaven/deephaven-core/wiki/The-Deephaven-Core-Roadmap-2022)
+* [Roadmap](https://github.com/deephaven/deephaven-core/wiki/The-Deephaven-Core-Roadmap-1H24)
 * [Release notes](https://github.com/deephaven/deephaven-core/releases)
 * [Milestones](https://github.com/deephaven/deephaven-core/milestones)
 * [The Deephaven Examples repo](https://github.com/deephaven-examples)
